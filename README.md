@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/ghost.png" alt="macOS Gotchas mascot - a ghost holding a .DS_Store file" width="180">
+</p>
+
 # macOS Gotchas
 
 **Problem-first fixes for surprising macOS behavior — with myths, undo steps, and tested versions.**
